@@ -1,8 +1,8 @@
 
-import streamlit as st
-from PIL import Image
+import streamlit as st  # streamlit = interface gráfica
+from PIL import Image # PIL/pillow serve para abrir e processar imagens
 
-# Configuração da página
+# Configuração da página (aba de cima do navegador)
 st.set_page_config(
     page_title="EcoVisionAI",
     page_icon="🌱",
@@ -24,9 +24,9 @@ st.write(
     """
 )
 
-st.divider()
+st.divider() # separador visual
 
-# Secção de carregamento
+# Secção de carregamento    
 st.header("📷 Analisar uma imagem")
 
 st.write(
@@ -79,7 +79,7 @@ else:
         "Carrega uma imagem para começar."
     )
 
-st.divider()
+st.divider() # separador visual
 
 # Informação adicional
 st.header("Sobre o projeto")
