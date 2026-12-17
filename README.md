@@ -1,1 +1,1 @@
-# EcoVision-AI
+# EcoVisionAI
