@@ -52,7 +52,7 @@ ambiente = st.selectbox(
 )
 
 # Mostrar imagem
-if imagem is not None:
+if imagem is not None: # Se o utilizador carregou uma imagem, então mostra a imagem
 
     foto = Image.open(imagem)
 
